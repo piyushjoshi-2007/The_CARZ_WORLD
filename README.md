@@ -1,6 +1,6 @@
 # 🚗 Carz World – MERN Learning Project
 
-Carz World is a **basic MERN stack learning project** created to understand the **complete MERN workflow** from frontend to backend.
+Carz World is a **MERN stack learning project** created to understand the **complete MERN workflow** from frontend to backend.
 
 This project focuses on learning how **React**, **Express**, and **MongoDB** work together in a real-world application.
 
