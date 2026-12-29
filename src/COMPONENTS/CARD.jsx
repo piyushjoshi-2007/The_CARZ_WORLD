@@ -2,7 +2,7 @@ import React from 'react'
 
 function CARD(props) {
 
-
+//props
   
   return (
    <>
